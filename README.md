@@ -1,5 +1,8 @@
 # CrackYourInternship – DSA Practice
 
+> 📦 **Migrated from [@Tirthchoksi22](https://github.com/Tirthchoksi22/-CrackYourInternship)**: this is my own project, moved here from my original GitHub account. I lost access to that account after losing its security credentials (2FA/recovery), so I've moved all my repositories to this new account, [@tirthchoksi72](https://github.com/tirthchoksi72). The full commit history is preserved, and you can compare it with the original repo.
+
+
 My solutions for the **#CrackYourInternship** 45-day DSA challenge by Arsh Goyal, a set of 250+ data structures and algorithms problems aimed at internship interview prep.
 
 ## Solutions
